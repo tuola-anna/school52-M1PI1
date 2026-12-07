@@ -1,0 +1,12 @@
+{
+  "name": "school52-site",
+  "description": "School 52 website",
+  "scripts": {
+    "lint:css": "stylelint \"**/*.css\"",
+    "lint:html": "htmlhint \"**/*.html\""
+  },
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "stylelint": "^18.1.0"
+  }
+}
